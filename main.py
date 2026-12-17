@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "That cookie had survived three days of polite 'no, you have it,' "
-    "and somebody had to end the standoff."
+    "I only wanted to read the plate underneath. It says 'For Santa,' "
+    "which would have been good to know first."
 )
 
 
