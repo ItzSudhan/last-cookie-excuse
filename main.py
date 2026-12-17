@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I only wanted to read the plate underneath. It says 'For Santa,' "
-    "which would have been good to know first."
+    "Grandma said someone should eat it before it goes to waste, and honestly, "
+    "I have never been more someone in my life."
 )
 
 
