@@ -3,7 +3,7 @@
 import os
 
 ENTRY = (
-    "Grandma said someone should eat it before it goes to waste, and honestly, "
+    "Grandma said someone should eat it before it goes to waste. "
     "I have never been more someone in my life."
 )
 
