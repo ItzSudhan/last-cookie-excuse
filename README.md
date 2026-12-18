@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/ItzSudhan/last-cookie-excuse/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 [![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/ItzSudhan/last-cookie-excuse/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
-An entry for "Last Cookie Excuse: A One-Line Comedy Bout": `main.py` writes to `entry.txt` one family-friendly excuse for eating the last Christmas cookie: Grandma asked for someone, and someone answered.
+An entry for "Last Cookie Excuse: A One-Line Comedy Bout": `main.py` writes to `entry.txt` one family-friendly excuse for eating the last Christmas cookie: technically, it was only a few hundred crumbs standing very close together.
 
 ## Run it
 

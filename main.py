@@ -3,7 +3,8 @@
 import os
 
 ENTRY = (
-    "I didn't eat the last cookie. I ate some crumbs that were holding hands."
+    "I didn't eat the last cookie. "
+    "I ate a few hundred crumbs that were standing very close together."
 )
 
 
